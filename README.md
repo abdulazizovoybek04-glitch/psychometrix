@@ -1,0 +1,2 @@
+# psychometrix
+psixologiya tadqiqot moduli
